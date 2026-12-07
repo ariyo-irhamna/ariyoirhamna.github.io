@@ -238,3 +238,13 @@
 **Status:**
 - Done: committed locally.
 - Pending: Ariyo pushes with GitHub Desktop; then check the live pages.
+
+## 2026-12-07 (later) — Chapter 1 abstract and the home-page media sentence
+
+**Operations:**
+- `_pages/about.md` and `_pages/research.md`: the Chapter 1 abstract replaced word for word with the abstract of the installed chapter (150 words). The Chapter 2 and 3 abstracts were checked against the installed chapters and are unchanged (147 and 149 words).
+- `_pages/about.md`: the sentence "For recent commentary, please visit In the Media." removed from the end of the commentary paragraph (author's request). The In the Media tab is unchanged.
+
+**Status:**
+- Done: committed locally.
+- Pending: Ariyo pushes with GitHub Desktop (two local commits); then check the live pages.
