@@ -229,3 +229,12 @@
 **Status:**
 - Done: committed locally.
 - Pending: push with GitHub Desktop (together with `ebd9eb9`); check the live pages after the Pages build.
+
+## 2026-12-07 — Chapter 1 to 3 abstracts updated
+
+**Operations:**
+- `_pages/about.md` and `_pages/research.md`: the abstracts of Chapters 1, 2 and 3 replaced word for word with the abstracts of the chapter files of 7 December 2026 (150, 147 and 149 words). Titles unchanged.
+
+**Status:**
+- Done: committed locally.
+- Pending: Ariyo pushes with GitHub Desktop; then check the live pages.
